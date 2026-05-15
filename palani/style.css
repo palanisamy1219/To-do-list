@@ -1,0 +1,62 @@
+h1{
+    font-size: 40px;
+}
+.main{
+    background: linear-gradient(red,blue);
+    height: 100vh;
+    width: 100vw;
+    text-align: center;
+    border: 10px solid black;
+}
+ input{
+    border-radius: 20px;
+    height: 50px;
+    width: 40vw;
+    text-align: center;
+    opacity: 0.7;
+    border: 3px solid black;
+    font-size: 20px;
+}
+button{
+    height: 40px;
+    width: 20vw;
+    font-size: 20px;
+    border: 3px solid black;
+}
+#result{
+    background-color: grey ;
+    height: 70vh;
+    width: 90vw;
+    align-items: center;
+    text-align: center;
+    margin: 60px;
+    border: 10px solid black;
+    overflow:scroll;
+    transform: matrix3d();
+}
+.list{
+     background: linear-gradient(blue,red);
+     display: inline-flex;
+     align-items: center;
+     border: 5px solid black;
+     border-radius: 20px;
+     margin: 10px;
+     text-align: center;
+     padding: 10px;
+     transition: all 0.5s;
+}
+.btn{
+    border-radius: 20px;
+    background-color: red;
+    width: 10vw;
+    transition: all 0.5s;
+}
+.list:hover{
+    transform: scale(1.1);
+    transition: 2s;
+
+}
+.btn:hover{
+    transform: scale(0.9);
+}
+
